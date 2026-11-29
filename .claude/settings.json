@@ -1,0 +1,23 @@
+{
+  "enabledPlugins": {
+    "ponytail@ponytail": true
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [{ "type": "command", "command": "grep -qE 'git rm|rm -r|reset --hard|push (-f|--force)' && { echo 'Blocked: destructive command. Ask Alrazi first.' >&2; exit 2; } || exit 0" }]
+      },
+      {
+        "matcher": "Edit|Write",
+        "hooks": [{ "type": "command", "command": "grep -q 'src/app/' && { echo 'Blocked: routes live in app/, not src/app/.' >&2; exit 2; } || exit 0" }]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [{ "type": "command", "command": "npx --no-install tsc --noEmit 1>&2 || exit 2" }]
+      }
+    ]
+  }
+}
