@@ -245,7 +245,7 @@ export default function HiringPage() {
                 logoType: "jpeg",
                 period: "Jan 2023 – Dec 2024",
                 category: "Enterprise Account Executive · Contact Center & Conversational AI Assurance",
-                highlights: "102% attainment · 9 multi-year contracts (3-year terms) · $1M+ TCV",
+                highlights: "102% attainment · 9 multi-year contracts (2–3 year terms) · $1M+ TCV",
               },
               {
                 company: "Telnyx",
@@ -319,7 +319,7 @@ export default function HiringPage() {
               label: "Conversational AI and CCaaS Assurance",
               title: "De-risking a cloud contact center and conversational AI migration",
               company: "Insurance enterprise, large contact center operation",
-              arr: "$205K ARR", tcv: "$617K TCV", cycle: "5–7 months", term: "2-year",
+              arr: "$205K ARR", tcv: "$410K TCV", cycle: "5–7 months", term: "2-year",
               challenge: "Mid-migration from legacy IVR and on-premise contact center to cloud CCaaS. No automated regression coverage for IVR or conversational AI flows. Production risk tied to regulatory exposure.",
               motion: "Engaged QA and CX operations leadership to map the testing gap. Connected production risk to regulatory exposure in the insurance context. Built the commercial case with VP CX as the economic buyer.",
               outcome: "Closed a two-year assurance agreement timed to the migration go-live. Eliminated manual regression testing across IVR and conversational AI flows.",
