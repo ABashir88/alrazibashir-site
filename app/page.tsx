@@ -15,7 +15,7 @@ export default function Home() {
       "@type": "Person",
       name: siteConfig.name,
       url: siteConfig.baseUrl,
-      jobTitle: "Founder & AI Industry Advisor",
+      jobTitle: "Founder & Independent AI Industry Advisor",
       sameAs: [siteConfig.social.github, siteConfig.hero.tertiaryCta.href],
       knowsAbout: ["Customer Experience", "Voice AI", "CCaaS", "CPaaS", "AI agents"],
     },
