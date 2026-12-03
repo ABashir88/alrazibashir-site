@@ -12,8 +12,8 @@ Verified figures (source of truth: the resume at public/Alrazi Bashir Resume.doc
 - Twilio: 110% attainment, $1M+ closed, $90K to $420K ACV
 - Motive (SDR manager): contributed to $450K+ closed-won in Year 1, 2 SDRs promoted to Commercial AE
 - Samsara (SDR): $500K qualified pipeline, 50% meeting-to-opportunity conversion, 106% attainment
-- 15+ multi-year agreements across Telnyx and Cyara; overall ACV range $60K to $550K; peak attainment 110%
-- Sales cycles: 4 to 9 months
+- 15+ multi-year agreements across Telnyx and Cyara; overall ACV range shown on site $65K to $550K (Interlink not shown); peak attainment 110%
+- Sales cycles shown on site: 5 to 9 months
 - Deal cases: $185K ARR / $370K TCV / 2-year; $205K ARR / $410K TCV / 2-year / 5–7 month cycle (owner-confirmed); $365K ARR / $730K TCV / 2-year
 
 Flag: any number that differs from this list, any TCV labeled as ACV, any SDR role described as AE work, any metric attributed to the wrong company.

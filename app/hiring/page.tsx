@@ -140,7 +140,7 @@ export default function HiringPage() {
           Enterprise Account Executive with 6+ years of full-cycle B2B SaaS sales, including net-new customer
           acquisition, territory ownership, and technical discovery across Voice AI, CPaaS, CCaaS, and automation
           markets. Closed $1M+ at Twilio, carried a $1.2M quota at Telnyx, and closed 15+ multi-year agreements
-          across Telnyx and Cyara, managing $60K–$550K ACV opportunities through prospecting, qualification,
+          across Telnyx and Cyara, managing $65K–$550K ACV opportunities through prospecting, qualification,
           negotiation, and close. As Searvis founder and independent AI industry advisor, I apply that same
           enterprise sales discipline and technical credibility to help Mid-Market, Commercial, and SMB
           organizations build efficient, high-conversion revenue pipelines.
@@ -158,8 +158,8 @@ export default function HiringPage() {
         >
           {[
             { value: "$1.2M", label: "Annual Quota" },
-            { value: "$60K to $550K", label: "ACV Range" },
-            { value: "4 to 9 months", label: "Sales Cycles" },
+            { value: "$65K to $550K", label: "ACV Range" },
+            { value: "5 to 9 months", label: "Sales Cycles" },
             { value: "15+", label: "Multi-Year Agreements" },
             { value: "110%", label: "Peak Attainment" },
           ].map((stat, i) => (
