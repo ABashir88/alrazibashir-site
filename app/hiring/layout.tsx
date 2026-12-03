@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Alrazi Bashir | Enterprise Account Executive | Hiring Overview",
-  description: "Enterprise Account Executive with 6+ years of full-cycle B2B SaaS sales across Voice AI, CPaaS, CCaaS, and automation. $1M+ closed at Twilio, $1.2M quota at Telnyx, 15+ multi-year agreements, $60K–$550K ACV.",
+  description: "Enterprise Account Executive with 6+ years of full-cycle B2B SaaS sales across Voice AI, CPaaS, CCaaS, and automation. $1M+ closed at Twilio, $1.2M quota at Telnyx, 15+ multi-year agreements, $65K–$550K ACV.",
   alternates: { canonical: "/hiring" },
   openGraph: {
     title: "Alrazi Bashir | Hiring Overview",

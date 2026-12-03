@@ -140,7 +140,7 @@ export default function HiringPage() {
           Enterprise Account Executive with 6+ years of full-cycle B2B SaaS sales, including net-new customer
           acquisition, territory ownership, and technical discovery across Voice AI, CPaaS, CCaaS, and automation
           markets. Closed $1M+ at Twilio, carried a $1.2M quota at Telnyx, and closed 15+ multi-year agreements
-          across Telnyx and Cyara, managing $60K–$550K ACV opportunities through prospecting, qualification,
+          across Telnyx and Cyara, managing $65K–$550K ACV opportunities through prospecting, qualification,
           negotiation, and close. As Searvis founder and independent AI industry advisor, I apply that same
           enterprise sales discipline and technical credibility to help Mid-Market, Commercial, and SMB
           organizations build efficient, high-conversion revenue pipelines.
@@ -158,8 +158,8 @@ export default function HiringPage() {
         >
           {[
             { value: "$1.2M", label: "Annual Quota" },
-            { value: "$60K to $550K", label: "ACV Range" },
-            { value: "4 to 9 months", label: "Sales Cycles" },
+            { value: "$65K to $550K", label: "ACV Range" },
+            { value: "5 to 9 months", label: "Sales Cycles" },
             { value: "15+", label: "Multi-Year Agreements" },
             { value: "110%", label: "Peak Attainment" },
           ].map((stat, i) => (
@@ -194,32 +194,11 @@ export default function HiringPage() {
         <div style={{ maxWidth: 1024, margin: "0 auto" }}>
           <p style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.09em", textTransform: "uppercase", color: "#9ca3af", marginBottom: 8, fontFamily: "var(--font-body)" }}>Career</p>
           <h2 style={{ fontSize: "clamp(22px, 3vw, 28px)", fontWeight: 700, letterSpacing: "-0.02em", color: "#0d1117", marginBottom: 36, fontFamily: "var(--font-body)" }}>
-            Full-cycle B2B SaaS sales across Enterprise and Mid-Market
+            Full-cycle enterprise B2B SaaS sales
           </h2>
 
           <div className="h-career-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 12 }}>
             {[
-              {
-                company: "Sayy",
-                logoType: "text",
-                period: "Feb 2014 – Dec 2018",
-                category: "Cofounder · Technology Startup",
-                highlights: "~4,000 monthly active users · Delta Air Lines trial agreement",
-              },
-              {
-                company: "Samsara",
-                logoType: "text",
-                period: "Apr 2016 – Dec 2016",
-                category: "Mid-Market Sales Development · IoT & Fleet Telematics",
-                highlights: "$500K qualified pipeline · 50% meeting-to-opportunity conversion · 106% attainment",
-              },
-              {
-                company: "Motive",
-                logoType: "text",
-                period: "Feb 2017 – Feb 2019",
-                category: "Mid-Market Sales Development Manager · IoT & Fleet Telematics",
-                highlights: "Built and coached an SDR team · contributed to $450K+ in closed-won revenue in Year 1 · 2 SDRs promoted to Commercial AE",
-              },
               {
                 company: "Twilio",
                 alt: "Twilio",
@@ -229,13 +208,6 @@ export default function HiringPage() {
                 period: "Mar 2019 – Feb 2021",
                 category: "Enterprise Account Executive · Cloud Communications & Contact Center",
                 highlights: "$1M+ closed · 110% attainment",
-              },
-              {
-                company: "Interlink",
-                logoType: "text",
-                period: "Mar 2021 – Dec 2022",
-                category: "Mid-Market Account Executive · RPA & Intelligent Automation",
-                highlights: "105% attainment · 6 net-new logos · $850K+ closed",
               },
               {
                 company: "Cyara",
@@ -289,7 +261,7 @@ export default function HiringPage() {
           </div>
 
           <p style={{ fontSize: 14, color: "#374151", marginTop: 20, fontWeight: 500, fontFamily: "var(--font-body)" }}>
-            <strong style={{ color: "#0d1117" }}>The progression:</strong> sales development leadership &rarr; full-cycle Mid-Market and Enterprise AE &rarr; founder &amp; AI industry advisory.
+            <strong style={{ color: "#0d1117" }}>The progression:</strong> cloud communications &rarr; contact center and conversational AI assurance &rarr; AI voice infrastructure &rarr; founder &amp; AI industry advisory.
           </p>
         </div>
       </section>
