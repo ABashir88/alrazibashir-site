@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Alrazi Bashir | Founder & AI Industry Advisor | Hiring Overview",
-  description: "AI industry advisor and former enterprise AE specializing in Voice AI, CPaaS, CCaaS, and conversational AI platforms. 6+ years closing $65K–$550K ACV deals with Fortune 1000 accounts.",
+  title: "Alrazi Bashir | Enterprise Account Executive | Hiring Overview",
+  description: "Enterprise Account Executive with 6+ years of full-cycle B2B SaaS sales across Voice AI, CPaaS, CCaaS, and automation. $1M+ closed at Twilio, $1.2M quota at Telnyx, 15+ multi-year agreements, $60K–$550K ACV.",
   alternates: { canonical: "/hiring" },
   openGraph: {
     title: "Alrazi Bashir | Hiring Overview",
-    description: "Experience across enterprise Voice AI, communications platforms and customer experience technology.",
+    description: "Enterprise Account Executive in B2B SaaS: new business development, territory ownership and Mid-Market & Commercial growth.",
     url: "https://alrazibashir.com/hiring",
     type: "profile",
     images: ["/opengraph-image"],

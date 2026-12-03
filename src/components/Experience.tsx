@@ -3,10 +3,14 @@ import { SectionHeader } from "./SectionHeader";
 
 // Condensed homepage summary. The full career grid, deal record, and resume live on /hiring.
 const ROLES = [
-  { company: "Searvis", role: "Founder & Independent AI Industry Advisor", period: "2026 – Present", current: true },
-  { company: "Telnyx", role: "Enterprise AE · AI voice infrastructure", period: "2025 – 2026" },
-  { company: "Cyara", role: "Enterprise AE · Contact center AI assurance", period: "2023 – 2024" },
-  { company: "Twilio", role: "Enterprise AE · Programmable communications", period: "2019 – 2021" },
+  { company: "Searvis", role: "Founder & Independent AI Industry Advisor", period: "Apr 2026 – Present", current: true },
+  { company: "Telnyx", role: "Enterprise Account Executive", period: "Jan 2025 – Apr 2026" },
+  { company: "Cyara", role: "Enterprise Account Executive", period: "Jan 2023 – Dec 2024" },
+  { company: "Interlink", role: "Mid-Market Account Executive", period: "Mar 2021 – Dec 2022" },
+  { company: "Twilio", role: "Enterprise Account Executive", period: "Mar 2019 – Feb 2021" },
+  { company: "Motive", role: "Mid-Market Sales Development Manager", period: "Feb 2017 – Feb 2019" },
+  { company: "Samsara", role: "Mid-Market Sales Development", period: "Apr 2016 – Dec 2016" },
+  { company: "Sayy", role: "Cofounder", period: "Feb 2014 – Dec 2018" },
 ];
 
 export default function Experience() {
